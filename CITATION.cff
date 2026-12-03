@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use Contractual Agentic AI, please cite this repository."
+type: software
+title: "Contractual Agentic AI: A Human-Supervised Framework for Contract-Based AI Workflows"
+authors:
+  - family-names: "Leiva"
+    given-names: "Favio"
+repository-code: "https://github.com/Favioleiva/contractualagenticAI"
+url: "https://github.com/Favioleiva/contractualagenticAI"
+abstract: >
+  A human-supervised, contract-oriented framework for
+  AI-assisted research and development, emphasizing
+  explicit authorization, bounded tasks, reproducibility,
+  verifiable outputs, traceability, and human responsibility.
